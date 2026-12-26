@@ -1,0 +1,14 @@
+{
+  "name": "js-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "start:cli": "npm run start --workspace=@sample/cli",
+    "start:web": "npm run start --workspace=@sample/web"
+  }
+}
